@@ -13,6 +13,10 @@ npm test
 npm audit --audit-level=low
 ```
 
+Installs honor the committed `.npmrc`: dependency lifecycle scripts are skipped
+(`ignore-scripts=true`), the lockfile is required, and the Node engine range is
+enforced. See [SECURITY.md](SECURITY.md) to report a vulnerability.
+
 Login and registration are visual demonstrations only. Their password fields
 and submit buttons are disabled because this project does not authenticate users
 or create accounts. The forms use POST as a fallback so credentials cannot be
