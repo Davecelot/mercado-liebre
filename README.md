@@ -2,7 +2,7 @@
 
 ## Run and validate locally
 
-Use Node.js 24.22.1 or a newer patched release in the 24.x line (`.nvmrc` pins
+Use Node.js 24.24.0 or a newer patched release in the 24.x line (`.nvmrc` pins
 the verified baseline).
 
 ```sh
